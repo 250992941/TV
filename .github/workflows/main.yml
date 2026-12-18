@@ -14,9 +14,9 @@ schedule:
     - cron: '0 04 * * *'
     - cron: '0 10 * * *'
     - cron: '0 13 * * *'
+    
   workflow_dispatch:
-    branches:
-      - master
+    
       
 permissions:
   contents: read
