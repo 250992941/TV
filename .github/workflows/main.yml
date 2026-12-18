@@ -16,7 +16,9 @@ schedule:
     - cron: '0 13 * * *'
     
   workflow_dispatch:
-
+    branches:
+      - master
+      
 permissions:
   contents: read
 
