@@ -1,4 +1,4 @@
-name: Generate playlist manually
+name: 'Update schedule'
 
 # ⚠️注意：请不要在 fork 的仓库中添加 `on: schedule` 定时任务（cron）。
 # 生成结果只能通过 Pages Artifact、每次运行独立的 Release 或外部端点发布，不得提交回 Git。
@@ -8,11 +8,18 @@ name: Generate playlist manually
 # Publish generated results only through a Pages artifact, a per-run release, or an external endpoint; never commit them to Git.
 # Use Docker, the CLI, the GUI, or external object storage for frequent or scheduled runs.
 
+
 on:
-schedule:
-   
-    
+  schedule:
+    - cron: '0 00 * * *'
+    - cron: '0 04 * * *'
+    - cron: '0 10 * * *'
+    - cron: '0 13 * * *'
   workflow_dispatch:
+    branches:
+      - master
+      - dev
+      - gd
     
       
 permissions:
